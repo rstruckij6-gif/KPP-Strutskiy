@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CinemaHub Desktop</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="desktop.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <h1>CinemaHub Desktop</h1>
+    <p>Афіша кінотеатру та розклад сеансів</p>
+  </header>
+  <main class="container">
+    <section class="features">
+      <h2>Додати фільм</h2>
+      <form id="movieForm" novalidate>
+        <label>Назва фільму<input id="movieInput" placeholder="Назва фільму" maxlength="200" autofocus></label>
+        <label>Жанр<input id="genre" placeholder="Жанр" maxlength="100"></label>
+        <label>Хвилини<input id="duration" type="number" min="1" max="9999" placeholder="120"></label>
+        <label>Сеанс<input id="showtime" type="time"></label>
+        <label class="wide">Опис (необов’язково)<input id="description" placeholder="Коротко про сюжет" maxlength="1200"></label>
+        <button id="addMovieButton" type="submit" disabled>Додати фільм</button>
+      </form>
+      <p id="message" role="status"></p>
+    </section>
+    <section class="features">
+      <div class="heading"><h2>Моя афіша</h2><span id="stats"></span></div>
+      <p id="empty">Фільмів поки немає. Додайте перший!</p>
+      <ul id="moviesList"></ul>
+    </section>
+  </main>
+</body>
+</html>
