@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Arial, sans-serif; background-color: #101c30; color: #eef5ff; line-height: 1.6; }
+.header { background-color: #17263e; padding: 20px 8%; text-align: left; }
+.header h1 { color: #38d9cf; font-size: 30px; margin: 0; }
+.header p { color: #b8cbe0; margin: 5px 0; }
+.container, .intro, .features { max-width: 1100px; margin: auto; padding: 0 20px; }
+.intro { margin-top:30px; text-align: center; padding: 55px 20px; }
+.intro h2 { font-size: 32px; margin-bottom: 15px; }
+.intro p { color: #b8cbe0; margin-bottom: 25px; }
+button { background-color: #38d9cf; color: #101c30; padding: 12px 25px; border: none; border-radius: 4px; font-size: 16px; font-weight: bold; cursor: pointer; }
+button:hover { background-color: #27bcb3; }
+.features { width:min(1060px, 100% - 40px); background-color: #20314b; padding: 25px; margin-bottom: 40px; border-radius: 4px; }
+.features h2 { margin-top: 0; color: #38d9cf; }
+.features ul { padding-left: 20px; }
+footer { background-color: #17263e; text-align: center; padding: 20px; margin-top: 40px; color: #b8cbe0; }
+@media (max-width: 768px) {
+    .intro { padding: 35px 15px; }
+}
+@media (max-width: 480px) {
+    .header { padding: 20px; }
+    .intro h2 { font-size: 24px; }
+    button { width: 100%; }
+}
+input, select, textarea {
+  min-width:0; width:100%; border:1px solid #59728f; padding:9px;
+  color-scheme:dark; background:#101c30; color:#eef5ff;
+  border-radius:4px; font:16px Arial,sans-serif;
+}
+input[type=checkbox] { width:17px; height:17px; accent-color:#38d9cf }
+:focus-visible { outline:2px solid #38d9cf; outline-offset:2px }
+[role=alert] { color:#ffb1ae }
+[role=status] { color:#70edc5 }
