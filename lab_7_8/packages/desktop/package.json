@@ -1,0 +1,17 @@
+{
+  "name": "cinemahub-monorepo-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "start": "electron ."
+  },
+  "dependencies": {
+    "@cinemahub/core": "*"
+  },
+  "main": "main.js",
+  "devDependencies": {
+    "electron": "45.8.2"
+  }
+}

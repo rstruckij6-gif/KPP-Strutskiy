@@ -1,0 +1,12 @@
+{
+  "name": "cinemahub-monorepo",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "npm test --workspaces --if-present",
+    "start:web": "npm run start -w @cinemahub/web",
+    "start:desktop": "npm run start -w cinemahub-monorepo-desktop"
+  }
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CinemaHub Web</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    {"imports":{"@cinemahub/core":"/node_modules/@cinemahub/core/index.js"}}
+  </script>
+  <script type="module" src="script.js"></script>
+</head>
+<body>
+  <header class="header">
+    <h1>CinemaHub Web</h1>
+    <p>Афіша кінотеатру · Дані у браузері</p>
+  </header>
+  <main class="container">
+    <section class="features">
+      <h2>Додати фільм</h2>
+      <form id="movieForm" novalidate>
+        <label>Назва фільму<input id="movieInput" name="title" placeholder="Назва фільму" autofocus></label>
+        <label>Жанр<input id="genre" name="genre" placeholder="Жанр"></label>
+        <label>Хвилини<input id="duration" name="duration" type="number" placeholder="120"></label>
+        <label>Сеанс<input id="showtime" name="showtime" type="time"></label>
+        <label class="wide">Опис (необов’язково)<input id="description" name="description" placeholder="Коротко про сюжет"></label>
+        <button id="addMovieButton" type="submit" disabled>Додати фільм</button>
+      </form>
+      <p id="message" role="status"></p>
+    </section>
+    <section class="features">
+      <div class="heading"><h2>Моя афіша</h2><span id="stats"></span></div>
+      <input id="search" type="search" aria-label="Пошук" placeholder="Пошук за назвою, жанром або описом">
+      <p id="empty">Фільмів поки немає. Додайте перший!</p>
+      <ul id="moviesList"></ul>
+    </section>
+  </main>
+</body>
+</html>
